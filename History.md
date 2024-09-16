@@ -1,6 +1,8 @@
 # 1st Millenium
 
 ## 1st Century
+### End of the Divine War
+The 0th year of the timeline is the end of the war between the gods of the great mountain, and the gods of the southern continent. This resulted in the destruction of the southern continent.
 
 ## 2nd Century
 
