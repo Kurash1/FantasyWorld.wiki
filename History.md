@@ -29,6 +29,7 @@
 ## 13th Century
 
 ## 14th Century
+### Birth of the Gnomish Empire
 
 ## 15th Century
 
@@ -45,8 +46,12 @@
 # 3rd Millenium
 
 ## 21st Century
+### Dwarven exodus from the Sword-Valley
+### Birth of the Orcish Peoples
 
 ## 22nd Century
+### Fall of the Gnomish empire
+### Rise of the Empire of Humanity
 
 ## 23rd Century
 
@@ -55,7 +60,8 @@
 ## 25th Century
 
 ## 26th Century
-2568 - Start of Eu4 mod
+### Start of Eu4 mod
+The eu4 mod begins at 2568
 ## 27th Century
 
 ## 28th Century
@@ -63,4 +69,5 @@
 ## 29th Century
 
 ## 30th Century
-2998 - End of Eu4 mod
+### End of Eu4 mod
+The eu4 mod ends at 2998
