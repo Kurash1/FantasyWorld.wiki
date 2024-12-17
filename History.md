@@ -23,6 +23,9 @@ The gods of a certain great mountain decide to create their own race called the 
 ## 100 - 50 PDW
 
 ## 50 - 0 PDW
+### Old Elven Golden Age
+The Old Elven Golden Age happened somewhere around 30 and 20 PDW.
+
 ### Kingdom of Vidsk
 The Great Kingdom of Vidsk existed somewhere between 30 and 10 PDW. Certain magical ruins remain of the kingdom on the eastern coasts of the continent, now known as the Viriky Coast.
 
