@@ -97,6 +97,7 @@ The 0th year of the timeline is the end of the war between the gods of the great
 
 ## 26th Century
 2508: The Rose elves arrive in the empire
+
 2510: Hamburrow buys the electorate 
 ### Start of Eu4 mod
 The eu4 mod begins at 2568
