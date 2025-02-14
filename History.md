@@ -82,8 +82,10 @@ The 0th year of the timeline is the end of the war between the gods of the great
 # 3rd Millenium
 
 ## 21st Century
-### Dwarven exodus from the Sword-Valley
 ### Birth of the Orcish Peoples
+2048
+### Dwarven exodus from the Sword-Valley
+2055
 
 ## 22nd Century
 ### Fall of the Gnomish empire
