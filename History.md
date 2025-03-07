@@ -83,14 +83,18 @@ The 0th year of the timeline is the end of the war between the gods of the great
 
 ## 21st Century
 ### Birth of the Orcish Peoples
-2048
+2045: Alexander slew his father and the supreme god Vilthur and went into exile to the mortal world.
+2048: The orcish gods no longer bound by Vilthur's laws went down to the mortal world and created the orcs. The orcish gods led their new peoples on a conquest path through the Sword-Valley destroying every dwarven hold while also turning most of the human citizens into more orcs.
 ### Dwarven exodus from the Sword-Valley
-2055
+2055: The dwarves gave up the fight against the Orcish gods and retreated into the Great Caves. Their human citizens were left behind in the Sword-Valley. Only the strongest of these humans survived, and became the Sword-Valley tribes. The Orcish gods returned to heaven.
 
 ## 22nd Century
 ### Fall of the Gnomish empire
+2106: The neighboring Gnomish Empire collapsed due to various problems caused by the fall of the Dwarven Civilization. They had lost their main trading partner, had gained a new incredibly ferocious enemy on their borders, and with all the death that had happened in the Sword-Valley a large population of demons had also been born. This all coincided with a new great horde of Centaurs becoming active, and one of the largest host of giants attacking all at once.
 ### Rise of the Empire of Humanity
-2133
+2112: Alexander seeing the devastation caused by the gods after his father's laws had been disrespected decided that there needs to be a new supreme god. And thus he set out to create one. He would make his brother, Orulkha into the supreme god of the humans, one of the most populous races. He reincarnated himself as a mortal human of one of the Sword-Valley tribes.
+2133: Alexander called to arms all of the Sword-Valley tribes and founded a great army at the Veshner valley. By the end of 2133, he had conquered almost half of the Sword-Valley with most orcs swearing fealty to him upon just seeing him fight once. With his first steps into the heartlands he declared the human empire. With an army of 150,000 orcs and humans. 
+2151: Alexander and his children had conquered the ultimate extent of the empire. During this time many of them had taken governorship of large amounts of land, though the actual governance was heavily done by remaining gnomish bureacraucy that was kept around since the fall of the gnomish empire. There was a sligh era of peace after the final conquests where Alexander governed the empire. During this time the built some of the 'Kaer' projects, migrated the humans from the Sword-Valley to the other lands, but it all ended when Alexander saw his brother declared the Supreme God. He vanished into thin air, and his first child took the role of Imperial Regent in his absence. To this day the "Emperors" are acting as regents for Alexander. 
 
 ## 23rd Century
 
