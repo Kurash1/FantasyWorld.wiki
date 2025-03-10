@@ -4,7 +4,7 @@ The following thesis will attempt to outline the history, cultural value and edu
 
 **The Rose Dragon and the History of the Rose-Blessed**
 
-The so-called Rose Dragon did apparently, at some point in their history, acted as ruler of the ancient Vorn tribe, from which modern Thornaire society gradually evolved. During their time as tribes-people in the Sword Valley the Rose-Blessed served as a form of ruler for the various clans of the tribe and were held in the highest regard. Their words were seen as apodictic law, unshakable unless directly contradicted by the dragon. 
+The so-called Rose Dragon apparently, at some point in their history, acted as ruler of the ancient Vorn tribe, from which modern Thornaire society gradually evolved. During their time as tribes-people in the Sword Valley the Rose-Blessed served as a form of ruler for the various clans of the tribe and were held in the highest regard. Their words were seen as apodictic law, unshakable unless directly contradicted by the dragon. 
 
 Following the collapse of the Gnomium the Vorn tribe, along with many others, migrated south into the lands now known as the Heartlands. There, they settled down and formed the grand duchy of Vorn, with its grand dukes and duchesses themselves being Rose-Blessed. Under the Grand Duchy, special education for these individuals was introduced at the magical academy of Rowan Tower. There, the realm’s wizards took it upon themselves to stabilise these unpredictable individuals, and properly educating them not only in sorcery but also in the more disciplined arcane arts of wizardry. 
 
