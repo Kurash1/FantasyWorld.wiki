@@ -103,6 +103,7 @@ The 0th year of the timeline is the end of the war between the gods of the great
 ## 24th Century
 
 ## 25th Century
+2422: The Orthorn Dwarves (Virikians) arrived on the Viriky coast.
 
 ## 26th Century
 2508: The Rose elves arrive in the empire
