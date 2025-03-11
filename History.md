@@ -4,7 +4,7 @@
 ### Modern Goblin Evolution
 The modern form of goblins begin to take shape during this time period.
 
-### Dungeons being to appear
+### Dungeons begin to appear
 Some time after the appearance of the modern goblins, dungeons appear in the world. These dungeons contain both treasures and threats for the goblins, and these dungeons also replicate a more primitive version of the goblins. Ones without souls, and less rationale.
 
 ## 250 - 200 PDW
