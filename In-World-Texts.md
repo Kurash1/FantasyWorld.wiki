@@ -2,7 +2,7 @@
 
 The following thesis will attempt to outline the history, cultural value and education of those the modern thornaire people call the Rose-Blessed. The Rose-Blessed being thus individuals in the thornairer parts of the Heartlands, that are in some way blessed or marked by the powers of the ancient Rose Dragon. 
 
-## The Rose Dragon and the History of the Rose-Blessed
+**The Rose Dragon and the History of the Rose-Blessed**
 
 The so-called Rose Dragon apparently, at some point in their history, acted as ruler of the ancient Vorn tribe, from which modern Thornaire society gradually evolved. During their time as tribes-people in the Sword Valley the Rose-Blessed served as a form of ruler for the various clans of the tribe and were held in the highest regard. Their words were seen as apodictic law, unshakable unless directly contradicted by the dragon. 
 
@@ -10,7 +10,7 @@ Following the collapse of the Gnomium the Vorn tribe, along with many others, mi
 
 Rose-Blessed also played a role during the Guilder War, which ended in a defeat for Vorn and the death of the last Rose-Blessed grand duke, Henri Thorne.
  
-## What are Rose-Blessed exactly?
+**What are Rose-Blessed exactly?**
 
 Rose-Blessed are a type of sorcerer, though it is difficult to determine whether they are angelic, fey or draconic as all three variants seem to occur in similar numbers. However, they share several key characteristics: an inherently unstable magical power within the bodies, pink hair, and silvery eyes. These traits emerge from ancient bloodlines, which do not necessarily have to be noble and can remain dormant for generations before resurfacing. As a result, Rose Blessed individuals can be born into any stratum of society, from paupers to farmers to the highest ranks of nobility. 
 
@@ -22,7 +22,7 @@ In case of “Angelhood” the sorcerous bloodline becomes even more unstable, r
 
 Interestingly, the currently known Angelkin Rose-Blessed is a half elf. Typically, one would expect both their human and elven traits to be equally present. Initially this was the case, but over time their human features progressively faded, leaving their elven traits more dominant. This change appears to be purely biological, as their soul remains unaffected and their mortality unchanged. Whether this process extends their lifespan, however, is unknown. 
 
-## How to properly educate and prepare a Rose-Blessed
+**How to properly educate and prepare a Rose-Blessed**
 
 Due to their inherently unstable nature and the threat they pose to society, education is mandatory for Rose-Blessed. At Rowan Tower, they are instructed in a variety of subjects, including but not limited to the seven liberal arts, Draconic, Elvish and a broad spectrum of arcane disciplines. 
 
