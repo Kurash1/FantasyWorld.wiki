@@ -18,6 +18,9 @@ The formations of the first great mountains began around this time. A bridge bet
 ### Humans are created
 The gods of a certain great mountain decide to create their own race called the humans. Other gods follow suit and create their own races, but out of these early races only the humans are remembered.
 
+### Age of Dragons
+A certain tribe of goblins believe into existence the first of the dragon-gods. A snake with eight hundred heads. This god creates the species of dragons, which come to dominate a large portion of the world. Many of them ascend to become dragon-gods as well. At some point the original dragon-god is slain and that begins the end of the age of dragons as dragon society becomes disconnected.
+
 ## 150 - 100 PDW
 
 ## 100 - 50 PDW
