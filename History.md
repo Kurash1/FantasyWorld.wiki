@@ -116,7 +116,7 @@ The 0th year of the timeline is the end of the war between the gods of the great
 2512 to 2515: First Guilder War
 
 ### Start of Eu4 mod
-The eu4 mod begins at 2568
+The eu5 mod begins at 2568, which roughly translates to 1337 but does not exactly translate.
 ## 27th Century
 
 ## 28th Century
