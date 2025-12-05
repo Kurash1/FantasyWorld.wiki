@@ -101,7 +101,7 @@ The 0th year of the timeline is the end of the war between the gods of the great
 
 **2151**: Alexander and his children had conquered the ultimate extent of the empire. During this time many of them had taken governorship of large amounts of land, though the actual governance was heavily done by remaining gnomish bureacraucy that was kept around since the fall of the gnomish empire. There was a sligh era of peace after the final conquests where Alexander governed the empire. During this time the built some of the 'Kaer' projects, migrated the humans from the Sword-Valley to the other lands, but it all ended when Alexander saw his brother declared the Supreme God. He vanished into thin air, and his first child took the role of Imperial Regent in his absence. To this day the "Emperors" are acting as regents for Alexander. 
 
-**2152**:The Grand Duchy of Vorn calls for a meeting of the imperial princes to redistribute the power within the empire in the wake of Alexander's disappearance.The first imperial bull establishes the process of deciding on a new ruler on an electoral basis. The grand duchies of the empire carve up special offices among themselves to elevate their position further. Smaller princes were largely ignored.
+**2152**: The Grand Duchy of Vorn calls for a meeting of the imperial princes to redistribute the power within the empire in the wake of Alexander's disappearance.The first imperial bull establishes the process of deciding on a new ruler on an electoral basis. The grand duchies of the empire carve up special offices among themselves to elevate their position further. Smaller princes were largely ignored.
 
 ## 23rd Century
 
