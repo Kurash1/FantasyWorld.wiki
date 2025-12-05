@@ -109,13 +109,15 @@ The 0th year of the timeline is the end of the war between the gods of the great
 2422: The Orthorn Dwarves (Virikians) arrived on the Viriky coast.
 
 ## 26th Century
+2500: Viola collapses; the western princes leave the empire due to feelings of eastern dominance in the wake of Viola's collapse
+
 2508: The Rose elves arrive in the empire
 
 2510: Hamburrow buys the electorate 
 
 2512 to 2515: First Guilder War
 
-### Start of Eu4 mod
+### Start of Eu5 mod
 The eu5 mod begins at 2568, which roughly translates to 1337 but does not exactly translate.
 ## 27th Century
 
@@ -124,5 +126,5 @@ The eu5 mod begins at 2568, which roughly translates to 1337 but does not exactl
 ## 29th Century
 
 ## 30th Century
-### End of Eu4 mod
-The eu4 mod ends at 2998
+### End of Eu5 mod
+The eu5 mod ends at 2998
