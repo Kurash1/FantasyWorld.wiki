@@ -123,6 +123,8 @@ The 0th year of the timeline is the end of the war between the gods of the great
 
 2516: Treaty of Roseria. Vorn becomes an electoral monarchy and is elevated into the status of a kingdom as Veshni lags the electoral votes to be elected. The Guilder War made most of the electors sour on Veshni. 
 
+2568: Elyria Vesher becomes Queen of Vorn.
+
 ### Start of Eu5 mod
 The eu5 mod begins at 2568, which roughly translates to 1337 but does not exactly translate.
 ## 27th Century
