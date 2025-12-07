@@ -119,6 +119,10 @@ The 0th year of the timeline is the end of the war between the gods of the great
 
 2512 to 2515: First Guilder War
 
+2515: Battle of Veshen Place. The Imperial Army invades Vorn with 30k men and defeats the grand duke of Vorn, Henri Thorne in battle. The Emperor is found dead shortly after the battle. The Young heir of Veshni stops the imperial army before it arrives at Roseria.
+
+2516: Treaty of Roseria. Vorn becomes an electoral monarchy and is elevated into the status of a kingdom as Veshni lags the electoral votes to be elected. The Guilder War made most of the electors sour on Veshni. 
+
 ### Start of Eu5 mod
 The eu5 mod begins at 2568, which roughly translates to 1337 but does not exactly translate.
 ## 27th Century
